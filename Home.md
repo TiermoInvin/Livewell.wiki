@@ -1,1 +1,1 @@
-test
+Hello! This is just a passion project at the moment, I don't know how to code or properly use GitHub so feel free to use the ideas mentioned here.
