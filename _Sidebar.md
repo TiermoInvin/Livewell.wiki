@@ -1,5 +1,5 @@
 # [Roadmap](Roadmap)
-- [UI&UX](UI&UX.md)
+- [UI&UX](UI&UX)
 
 # [Progressions]()
 - [Pushing](Pushing)
