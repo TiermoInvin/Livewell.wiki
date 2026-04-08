@@ -1,3 +1,23 @@
+# Philosophy & Takeaways at the moment.
+## April 8, 2026
+
+### Sources
+- Need to get a sort of average of what is recommended, don't listen blindly to one singular source since doctors can be wrong and that's sad but like that's why meta-analyses are higher-ranked than one doctor's word of mouth.
+- Need to be wary of taking information from US Government sources as there may be an increasing amount of misinformation due to the MAHA movement.
+
+### Takeaways
+- I think lifting is very important for muscle and joint strengthening, helping to preserve independence throughout life.
+- I think cardio is also very important so as to improve heart health and be able to function for longer periods of time.
+- Mobility is also important because people who go to the gym sometimes do shortened as opposed to lengthen partials and they don't stretch their muscles as much.
+- Things to avoid sickness need to be developed more.
+- Mental health is just as important as physical health so I wanted to include recommendations for mental health here as well. Maybe a tracker, journal, to-do list, meditation, in to improve mindfulness and life-direction/productivity.
+- Addictions need to be covered too alcohol, smoking, and vaping specifically.
+- This app helps to improve quality of life, and allow people to move and feel independent as long as possible.
+
+### Main Points
+
+
+
 # UK NHS
 ## Guidelines for different groups of people
 
@@ -21,3 +41,8 @@
 
 ## AHA (American Heart Association)
 ### [Healthy Living](https://www.heart.org/en/healthy-living)
+
+## [Harvard Health Publishing - 5 of the best exercises you can ever do](https://www.health.harvard.edu/staying-healthy/5-of-the-best-exercises-you-can-ever-do)
+- Some skepticism for the writer's knowledge due to such a poor recommendation for lifting.
+
+## [Mayo Clinic](https://www.mayoclinic.org/healthy-lifestyle/fitness/basics/fitness-basics/hlv-20049447)
