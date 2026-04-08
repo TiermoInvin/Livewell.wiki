@@ -2,7 +2,9 @@
 - Market is much more busy than I thought it was.
 - refer to [UI&UX Comparison.md](UI&UX%20Comparison.md)
 
-Workouts should be like Strong because I think it's pretty ubiquitous and a generally decent experience. LiftLog's feels like a hurdle new users need to overcome if they move.
+Integrating LiftLog and OutRun in one Exercise page, [simonoppowa](https://github.com/simonoppowa)
+[OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker), [Open Food Facts](https://github.com/openfoodfacts), and [USDA Food Data Central](https://fdc.nal.usda.gov/) on a Health page
+Mood and Sleep need sources of inspiration and code. May need to code these instead.
 
 # Written so far
 
@@ -54,7 +56,8 @@ Workouts should be like Strong because I think it's pretty ubiquitous and a gene
 > - or cable loaded pin
 > - cardio machines
 8. Workout Frequency + Days Available
-- Recommendations based of American Health Association, UK National Health Association, and CDC
+[Activity Guidelines with Sources](Activity%20Guidelines)
+
 9. Desired Time Spent
 10. Save on device, Self-host, or Sync with Cloud Provider
 
