@@ -16,7 +16,24 @@
 
 ### Main Points
 
+#### Mayo Clinic from HHS 2024
 
+##### MED (minimum effective dose)
+Small amounts of physical activity can be helpful. Being active for short periods of time during the day can add up and have health benefits.
+Aerobic activity:
+=>150 minutes of moderate OR =>75 minutes of vigorous aerobic activity/week.
+You also can get an equal combination of moderate and vigorous activity.
+
+Aim to spread out this exercise over a few days or more in a week.
+
+Strength training: 
+Exercises for all major muscle groups at least 2/week. 
+1 set/exercise is enough for health and fitness benefits. 
+Use a weight/resistance level heavy enough to tire your muscles after about 12 to 15 repetitions.
+
+##### GHB (greater health benefit) 
+=>300 minute/week of moderate aerobic activity. 
+May help with weight loss or keeping off lost weight. 
 
 # UK NHS
 ## Guidelines for different groups of people
