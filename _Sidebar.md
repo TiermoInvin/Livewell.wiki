@@ -1,5 +1,6 @@
 # [Roadmap](Roadmap)
 - [UI&UX](UI&UX)
+- [Guidelines from Official Sources](Guidelines%20from%20Official%20Sources)
 
 # [Progressions](Progressions)
 - [Pushing](Pushing)
@@ -12,4 +13,4 @@
 - [Custom File Format](Custom%20File%20Format)
 - [Exercise Index](Exercise%20Index)
 - [Designing Routine Generator](Designing%20Routine%20Generator)
-- [Guidelines from Official Sources](Guidelines%20from%20Official%20Sources)
+
