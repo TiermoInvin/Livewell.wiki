@@ -4,8 +4,8 @@
 # [Progressions]()
 - [Pushing](Pushing)
 - [Pulling](Pulling)
-- [Training Your Core](Training Your Core)
-- [Grip & Forearms](Grip & Forearms)
+- [Training Your Core](Training_Your_Core)
+- [Grip & Forearms](Grip_&_Forearms)
 - [Legs](Legs)
 
 # Features
