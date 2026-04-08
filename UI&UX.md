@@ -47,7 +47,14 @@ Workouts should be like Strong because I think it's pretty ubiquitous and a gene
                - Rock Climbing
                - Bouldering
 7. Equipment Available to you
+> - racks
+> - attachments
+> - machines
+> - plate loaded pin
+> - or cable loaded pin
+> - cardio machines
 8. Workout Frequency + Days Available
+- Recommendations based of American Health Association, UK National Health Association, and CDC
 9. Desired Time Spent
 10. Save on device, Self-host, or Sync with Cloud Provider
 
