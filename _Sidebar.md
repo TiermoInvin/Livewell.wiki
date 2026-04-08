@@ -9,6 +9,6 @@
 - [Legs](Legs)
 
 # Features
-- [File Format](File Format)
-- [Exercise Index](Exercise Index)
-- [Designing Routine Generator](Designing Routine Generator)
+- [File Format](File_Format)
+- [Exercise Index](Exercise_Index)
+- [Designing Routine Generator](Designing_Routine_Generator)
