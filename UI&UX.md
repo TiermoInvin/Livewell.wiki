@@ -56,7 +56,7 @@ Mood and Sleep need sources of inspiration and code. May need to code these inst
 > - or cable loaded pin
 > - cardio machines
 8. Workout Frequency + Days Available
-[Activity Guidelines with Sources](Activity%20Guidelines)
+[Guidelines from Official Sources)(Guidelines%20from%20Official%20Sources)
 
 9. Desired Time Spent
 10. Save on device, Self-host, or Sync with Cloud Provider
