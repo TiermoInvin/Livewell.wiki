@@ -127,12 +127,13 @@ You can do activities that strengthen your muscles on the same or different days
 
 Muscle-strengthening exercises are not always an aerobic activity, so you'll need to do them as well as your 150 minutes of aerobic activity.
 
-# 1) [UK NHS](https://www.nhs.uk/) 
-## Guidelines for different groups of people
+# Official
+## 1) [UK NHS](https://www.nhs.uk/) 
+### Guidelines for different groups of people
 
 [Collection Page](https://www.gov.uk/government/collections/physical-activity-guidelines)
 
-# Age Groups in Years
+### Age Groups in Years
 [<5](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-under-five-years/)
 
 [5-18](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-and-young-people/)
@@ -142,19 +143,19 @@ Muscle-strengthening exercises are not always an aerobic activity, so you'll nee
 
 [=>65](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-older-adults/)
 
-## [Wheelchair Users](https://www.nhs.uk/live-well/exercise/wheelchair-users-fitness-advice/)
+### [Wheelchair Users](https://www.nhs.uk/live-well/exercise/wheelchair-users-fitness-advice/)
 - Page last reviewed: 22 December 2022, Next review due: 22 December 2025 
 
-## Takeaways
+### Takeaways
 
-# US
-## 2) CDC (Centers for Disease Control and Prevention)
+## US
+### 2) CDC (Centers for Disease Control and Prevention)
 [Site Index for Physical Activity Basics](https://www.cdc.gov/physical-activity-basics/site.html#gen)
 
-## 3) AHA (American Heart Association)
+### 3) AHA (American Heart Association)
 ### [Healthy Living](https://www.heart.org/en/healthy-living)
 
-## 4) [Harvard Health Publishing - 5 of the best exercises you can ever do](https://www.health.harvard.edu/staying-healthy/5-of-the-best-exercises-you-can-ever-do)
+### 4) [Harvard Health Publishing - 5 of the best exercises you can ever do](https://www.health.harvard.edu/staying-healthy/5-of-the-best-exercises-you-can-ever-do)
 - Some skepticism for the writer's knowledge due to such a poor recommendation for lifting.
 
-## 5) [Mayo Clinic](https://www.mayoclinic.org/healthy-lifestyle/fitness/basics/fitness-basics/hlv-20049447)
+### 5) [Mayo Clinic](https://www.mayoclinic.org/healthy-lifestyle/fitness/basics/fitness-basics/hlv-20049447)
