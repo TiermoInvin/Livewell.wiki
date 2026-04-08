@@ -16,22 +16,21 @@
 
 ### Main Points
 
-#### Mayo Clinic from HHS 2024
-
-##### MED (minimum effective dose)
+#### MED (minimum effective dose)
 Small amounts of physical activity can be helpful. Being active for short periods of time during the day can add up and have health benefits.
-Aerobic activity:
-=>150 minutes of moderate OR =>75 minutes of vigorous aerobic activity/week.
-You also can get an equal combination of moderate and vigorous activity.
 
-Aim to spread out this exercise over a few days or more in a week.
+Aerobic activity:
+=>150 minutes of moderate OR =>75 minutes of vigorous aerobic activity/week.[1](https://www.mayoclinic.org/healthy-lifestyle/fitness/basics/fitness-basics/hlv-20049447)[2](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/)
+You also can get an equal combination of moderate and vigorous activity.[1](https://www.mayoclinic.org/healthy-lifestyle/fitness/basics/fitness-basics/hlv-20049447)
+
+Aim to spread out this exercise over a few days or more in a week.[1](https://www.mayoclinic.org/healthy-lifestyle/fitness/basics/fitness-basics/hlv-20049447)
 
 Strength training: 
-Exercises for all major muscle groups at least 2/week. 
-1 set/exercise is enough for health and fitness benefits. 
-Use a weight/resistance level heavy enough to tire your muscles after about 12 to 15 repetitions.
+Exercises for all major muscle groups ((legs, hips, back, abdomen, chest, shoulders and arms) at least 2/week. [1](https://www.mayoclinic.org/healthy-lifestyle/fitness/basics/fitness-basics/hlv-20049447)[2](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/)
+1 set/exercise is enough for health and fitness benefits. [1](https://www.mayoclinic.org/healthy-lifestyle/fitness/basics/fitness-basics/hlv-20049447)
+Use a weight/resistance level heavy enough to tire your muscles after about 12 to 15 repetitions. [1](https://www.mayoclinic.org/healthy-lifestyle/fitness/basics/fitness-basics/hlv-20049447)
 
-##### GHB (greater health benefit) 
+#### GHB (greater health benefit) 
 =>300 minute/week of moderate aerobic activity. 
 May help with weight loss or keeping off lost weight. 
 
