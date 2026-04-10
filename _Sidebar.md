@@ -4,10 +4,9 @@
 
 # [Progressions](Progressions)
 
-## Resistance Training (Lifting and Calisthenics)
-
-### Foundational
-- [Minimum Effective Dose](Minimum%20Effective%20Dose)
+## Foundational
+- [Minimum Effective Dose](Minimum%20Effective%20Dose%20For%20Everything)
+- [Activity](Activity)
 
 ### Specific
 - [Pushing](Pushing)
@@ -16,12 +15,6 @@
 - [Grip & Forearms](Grip%20&%20Forearms)
 - [Legs](Legs)
 - [Progression Schemes](Progression%20Schemes)
-
-## Cardio
-### Foundational
-- [Activity](Activity)
-
-### Specific
 - [VO2 Max](VO2%20Max)
 
 ## Diet
