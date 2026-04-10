@@ -17,6 +17,7 @@
 
 ## Cardio
 ### Foundational
+- [Activity](Activity)
 
 ### Specific
 - [VO2 Max](VO2%20Max)
