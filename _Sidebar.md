@@ -3,11 +3,27 @@
 - [Guidelines from Official Sources](Guidelines%20from%20Official%20Sources)
 
 # [Progressions](Progressions)
+
+## Resistance Training (Lifting and Calisthenics)
+
+### Foundational
+### Specific
 - [Pushing](Pushing)
 - [Pulling](Pulling)
 - [Training Your Core](Training%20Your%20Core)
 - [Grip & Forearms](Grip%20&%20Forearms)
 - [Legs](Legs)
+- [Progression Schemes](Progression%20Schemes)
+
+## Cardio
+### Foundational
+
+### Specific
+- [VO2 Max](VO2%20Max)
+
+## Diet
+### Foundational
+### Specific
 
 # Features
 - [Custom File Format](Custom%20File%20Format)
