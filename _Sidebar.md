@@ -7,6 +7,8 @@
 ## Resistance Training (Lifting and Calisthenics)
 
 ### Foundational
+- [Minimum Effective Dose](Minimum%20Effective%20Dose)
+
 ### Specific
 - [Pushing](Pushing)
 - [Pulling](Pulling)
