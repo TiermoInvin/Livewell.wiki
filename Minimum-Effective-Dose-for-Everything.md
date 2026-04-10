@@ -5,12 +5,12 @@ Small amounts of physical activity can be helpful. Being active for short period
 
 * Adults (19-64, and disabled, pregnant, or post-natal) should do some type of physical activity every day. Exercise just 1-2x/week can reduce the risk of heart disease or stroke.
 
-*     spread exercise evenly over 4 to 5 days a week, or every day
-*     reduce time spent sitting or lying down and break up long periods of not moving with some activity
-*     Points for the pregnant:
+* spread exercise evenly over 4 to 5 days a week, or every day
+* reduce time spent sitting or lying down and break up long periods of not moving with some activity
+* Points for the pregnant:
 
-*         When you start exercising after pregnancy, make sure your physical activity choices reflect your activity levels before pregnancy. You should include strength training.
-*         After your 6-8 week postnatal check, you can start to do more intense activities if you feel you're able to. Vigorous activity is not recommended if you were inactive before pregnancy. [1](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/)
+> * When you start exercising after pregnancy, make sure your physical activity choices reflect your activity levels before pregnancy. You should include strength training.
+> * After your 6-8 week postnatal check, you can start to do more intense activities if you feel you're able to. Vigorous activity is not recommended if you were inactive before pregnancy. [1](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/)
 
 Aerobic activity: =>150 minutes of moderate OR =>75 minutes of vigorous aerobic activity/week.[5](https://www.mayoclinic.org/healthy-lifestyle/fitness/basics/fitness-basics/hlv-20049447) [1](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/) 
 
@@ -29,14 +29,14 @@ Moderate activity will raise your heart rate, and make you breathe faster and fe
 
 Examples of moderate intensity activities include:
 
-    brisk [walking](https://www.nhs.uk/live-well/exercise/walking-for-health/)
-    water aerobics
-    riding a bike
-    dancing
-    doubles tennis
-    pushing a lawn mower
-    hiking
-    rollerblading
+* brisk [walking](https://www.nhs.uk/live-well/exercise/walking-for-health/)
+* water aerobics
+* riding a bike
+* dancing
+* doubles tennis
+* pushing a lawn mower
+* hiking
+* rollerblading
 
 What counts as vigorous activity?
 
@@ -48,15 +48,15 @@ Most moderate activities can become vigorous if you increase your effort.
 
 Examples of vigorous activities include:
 
-    running
-    swimming
-    riding a bike fast or on hills
-    walking up the stairs
-    sports, like football, rugby, netball and hockey
-    skipping
-    aerobics
-    gymnastics
-    martial arts
+* running
+* swimming
+* riding a bike fast or on hills
+* walking up the stairs
+* sports, like football, rugby, netball and hockey
+* skipping
+* aerobics
+* gymnastics
+* martial arts
 
 For a moderate to vigorous workout, [get running with Couch to 5K](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/), a 9-week running plan for beginners.
 
