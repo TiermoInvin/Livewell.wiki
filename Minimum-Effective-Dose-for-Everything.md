@@ -73,6 +73,7 @@ Examples of very vigorous activities include:
 * running up stairs
 * spinning classes
 
+## Strength
 What activities strengthen muscles?
 
 To get health benefits from strength exercises, you should do them to the point where you need a short rest before repeating the activity.
@@ -95,7 +96,6 @@ Try exercise routines like:
 
 strength workout videos in our [Fitness Studio exercise videos](https://www.nhs.uk/live-well/exercise/)
 
-## Strength
 You can do activities that strengthen your muscles on the same or different days as your aerobic activity – whatever's best for you.
 
 Muscle-strengthening exercises are not always an aerobic activity, so you'll need to do them as well as your 150 minutes of aerobic activity.
