@@ -1,6 +1,7 @@
 # [Roadmap](Roadmap)
 - [UI&UX](UI&UX)
-- [Guidelines from Official Sources](Guidelines%20from%20Official%20Sources)
+- [Guidelines](Guidelines)
+- [Management and Coordination](Management%20and%20Coordination)
 
 # [Progressions](Progressions)
 
