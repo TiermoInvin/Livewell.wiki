@@ -64,7 +64,14 @@ Welcome to the Livewell wiki!
 	- Pictures of your Workout like in Strava OR a link to your picture saved as a different file if you were to download your workout logs.
 
 
-- Meals
+- Meals (refer to cookwell, opennutritracker, cronometer, and more)
+> - Macros then Micros, easy input with a numpad and a key specifically for units with built in calculator that calculates nutrition for quantity depending on your nutrition data
+
+From a GitHub repo on food
+- When buying groceries, you can save it in your “Foodstores/Pantry” in the app
+
+- Recipe searcher based on things you already have in your pantry
+	- Fitting your remaining macros and micros
 - Sleep
 
 ### Save on device in Markdown/.csv form
