@@ -1,4 +1,13 @@
 # Open-Source Standardized Fitness File Format:
+## Goals / Clarifications
+- Open-Source Standardized Workout File 
+- Written Format so it is readable to a layman, sort of like how markdown can be used by any document editor and isn't really proprietary afaik.
+- Data-efficient (I'd like it to be, but I have no education in computer science)
+	- A lot could probably optimized to not even be included in the format since it might be able to be covered in the file itself.
+- Explained
+	- First indent = what is actually in the file
+		- 2nd Indent = Explanation
+
 ## Possible Names
 - .fits
 - .fit
@@ -21,14 +30,6 @@
 	- Could go hand in hand with SMF and SSF for Meal and Sleep
 
 
-## Goals / Clarifications
-- Open-Source Standardized Workout File 
-- Written Format so it is readable to a layman, sort of like how markdown can be used by any document editor and isn't really proprietary afaik.
-- Data-efficient (I'd like it to be, but I have no education in computer science)
-	- A lot could probably optimized to not even be included in the format since it might be able to be covered in the file itself.
-- Explained
-	- First indent = what is actually in the file
-		- 2nd Indent = Explanation
 
 ## File Contents (Markdown or .csv form)
 - Workout n (where n = a positive integer)
