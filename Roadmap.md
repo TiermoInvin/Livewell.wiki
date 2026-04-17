@@ -91,3 +91,49 @@ From a GitHub repo on food
 - Swift - iOS
 - Kotlin - Android
 - C++ - MacOS, Windows, and Linux.
+
+# Unorganized
+# Livewell = Create an Open Source Fitness App
+[[Physical Improvement](https://github.com/TiermoInvin/Livewell/wiki/Roadmap/Physical%20Improvement.md)](Physical%20Improvement.md)
+-   Open Source Fitness Program Maker (Cardio, Resistance Training \[BW or Weights\], and Sports) + Diet Plan. Macrofactor + MyoAdapt + Strava
+    -   [[Link to muscle/strength section](https://github.com/TiermoInvin/Livewell/wiki/Roadmap/_edit#Muscle%20/%20Strength)](#Muscle%20/%20Strength)
+- [ ] Features
+	-   Fitness (Muscle diagram showing which exercises result in which muscles are targeted)
+			-   intersection w/Medical + Art + Coding communities
+				-   Artists can make the art for it
+				-   Coders can change how the graphics interact
+	- [ ] Knowledge/Specialization Levels
+		- [ ] Beginner
+		- [ ] Intermediate
+		- [ ] Advanced
+	- [ ] Fitness App
+		- [ ] Export from Strong
+		- [ ] Create standardized file format for workouts
+			- [ ] Maybe even one for meals/diets
+			- [ ] space-efficient 
+			- [ ] and readable
+		- [ ] Powerlifting
+		- [ ] Calisthenics
+		- [ ] Powerbuilding
+		- [ ] Bodybuilding
+		- [ ] Cardio
+			- [ ] Running
+			- [ ] Swimming
+			- [ ] Biking
+			- [ ] Sports
+		- [ ] https://github.com/ethanfann/avarts strava
+		- [ ] https://github.com/jessedelira/gym-tracker 
+		- [ ] https://github.com/LiamMorrow/LiftLog 183
+		- [ ] https://github.com/parsonsmatt/QuickLift
+		- [ ] https://github.com/astashov/liftosaur
+		- [ ] https://github.com/kabouzeid/Iron
+		- [ ] https://github.com/kabouzeid/Iron
+		- [ ] https://github.com/brettalcox/logU-swift
+		- [ ] 
+	- [ ] Diet
+		- [ ] https://github.com/simonoppowa/OpenNutriTracker 865 stars
+		- [ ] https://github.com/dylanleigh/PriceAndNutritionTrackingSystem 123stars
+		- [ ] https://github.com/femiaf13/manatee-fitness 45stars
+		- [ ] https://github.com/russellsteadman/foodweb 10
+		- [ ] How are macros gathered, do they fluctuate?
+		- [ ] Meal availability, suggestions
