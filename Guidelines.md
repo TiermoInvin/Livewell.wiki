@@ -1,4 +1,13 @@
-# Official
+# To-research
+- Differences in training with the different sexes
+	- Male
+	- Female 
+	- Intersex
+**Consolidation of Stressors** from JPStrength
+1/3 lifting, 2/3 cardio (lifting x 2 = cardio)
+
+
+# Official Sources
 ## 1) [UK NHS](https://www.nhs.uk/) 
 ### Guidelines for different groups of people
 
