@@ -6,9 +6,7 @@ Integrating LiftLog and OutRun in one Exercise page, [simonoppowa](https://githu
 [OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker), [Open Food Facts](https://github.com/openfoodfacts), and [USDA Food Data Central](https://fdc.nal.usda.gov/) on a Health page
 Mood and Sleep need sources of inspiration and code. May need to code these instead.
 
-# Written so far
-
-## Initial opening:
+# Initial opening:
 1. Name
 2. Age
 3. Gender/Sex
@@ -18,6 +16,8 @@ Mood and Sleep need sources of inspiration and code. May need to code these inst
 5. Progression Level
 6. Goals
   - Muscle Growth
+> - Focus Points
+> - Deprioritization
   - Strength
       - Powerlifting
       - Olympic Weightlifting
@@ -85,6 +85,42 @@ History
 - Transitions to calendar
 
 ## Homepage
+It should be so easy to start with “**Record**”
+## Movement
+- Segmented (sets)
+	- Lifting
+	- Calisthenics
+	- Jumps
+	- Throws
+	- Holds
+- Mixed/Sprint
+	- limited and segmented versions of the below
+	- maybe can be found in both
+	- displayed like lifting sets but their non-sprint version comes with a map if possible that enlarges when highlighted 
+- Continuous/Extended
+	- Cardio
+		- Stepping
+			- Walking/Hiking -> Running/Trail Run
+				- Stair Climbing
+			- I don’t think putting a difference here would help simplification so it would be one category and statistics are basically the same? But it does improve overtime so your runs can become what your sprints used to look like.
+				- Maybe set after the workout or calculated using your limb lengths for walking speed range, and anything above that is a jog/run
+			- Time, distance, pace, elevation, O2, bpm, cadence
+		- Biking/Cycling
+		- Swimming
+		- Rowing
+			- Stroke Rate
+	- Other/exceptional
+		- Mountain-climbing & Freesoloing
+	- Marathon
+	- Race
+	- Sprint
+
+## Meal
+
+## Sleep
+
+## Mood
+
 ### Weight
 ### Pinned 
 #### Meals
